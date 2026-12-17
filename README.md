@@ -1,4 +1,4 @@
-# 🎓 University Course Selection System & Automated Testing
+#  University Course Selection System & Automated Testing
 
 Bu proje, Spring Boot kullanılarak geliştirilmiş bir Üniversite Ders Seçimi ve Danışman Onay Sistemi'dir. Projenin temel amacı, ders seçim süreçlerini yönetmenin yanı sıra yazılım kalitesini güvence altına almak için Unit Test, Integration Test ve Selenium E2E Test süreçlerini uygulamaktır. Ayrıca Docker ve Jenkins kullanılarak CI/CD süreçleri ele alınmıştır.
 
@@ -57,7 +57,7 @@ src/
 
 ---
 
-## 🧪 Test Senaryoları ve Stratejisi
+##  Test Senaryoları ve Stratejisi
 
 Projede test süreçleri üç ana katmanda kurgulanmıştır.
 
